@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.14
+scikit-learn>=1.5
+matplotlib>=3.7
+seaborn>=0.13
+statsmodels>=0.14
+pyportfolioopt>=1.5.5
+skfolio>=0.1
+networkx>=3.0
+joblib>=1.3
+massive>=2.8
+quantstats>=0.0.62
+pytest>=7.4
